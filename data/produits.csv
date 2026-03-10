@@ -1,0 +1,25 @@
+produit_id,nom_produit,categorie,prix_unitaire,cout_unitaire,marge_pct
+P0001,Laptop Pro 15,Electronique,1299,890,31.5
+P0002,Smartphone X12,Electronique,899,580,35.5
+P0003,Tablette Air,Electronique,549,340,38.1
+P0004,Ecouteurs BT Pro,Electronique,149,45,69.8
+P0005,Montre Connectee,Electronique,299,150,49.8
+P0006,Enceinte Portable,Electronique,79,28,64.6
+P0007,Veste Premium,Mode,189,65,65.6
+P0008,Jean Slim Fit,Mode,79,22,72.2
+P0009,Sneakers Urban,Mode,129,42,67.4
+P0010,T-shirt Basique,Mode,29,8,72.4
+P0011,Pull Cachemire,Mode,149,48,67.8
+P0012,Sac a Main Cuir,Mode,199,70,64.8
+P0013,Aspirateur Robot,Maison,399,180,54.9
+P0014,Machine a Cafe,Maison,249,95,61.8
+P0015,Lampe Design LED,Maison,89,25,71.9
+P0016,Set Casseroles,Maison,159,55,65.4
+P0017,Literie Premium,Maison,349,120,65.6
+P0018,Diffuseur Huiles,Maison,49,12,75.5
+P0019,Velo Electrique,Sport,1499,820,45.3
+P0020,Tapis de Yoga,Sport,39,10,74.4
+P0021,Halteres Set,Sport,89,30,66.3
+P0022,Montre Sport GPS,Sport,249,100,59.8
+P0023,Sac de Sport,Sport,59,18,69.5
+P0024,Tenue Running,Sport,99,32,67.7
